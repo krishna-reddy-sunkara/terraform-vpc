@@ -22,6 +22,5 @@ resource "aws_vpc_peering_connection" "default" {
     {
         Name = "${var.project}-${var.environment}-default"
     }
-    var.
   )
 }
