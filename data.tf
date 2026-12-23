@@ -15,7 +15,7 @@ data "aws_route_table" "main" {
   }
 }
 
-data "aws_route_table" "default" {
+data "aws_route_table" "default" {  #here have doubt about it
   vpc_id = data.aws_vpc.default.id
 }
 
